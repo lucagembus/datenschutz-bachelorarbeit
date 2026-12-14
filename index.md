@@ -7,8 +7,8 @@ Die erhobenen Daten werden ausschließlich zur wissenschaftlichen Auswertung im 
 ## 2. Verantwortlicher und Kontakt
 Verantwortlich für die Verarbeitung der Umfragedaten ist:
 
-Luca Jan Gembus<br>
-20222@nordakademie.de
+- Name: Luca Jan Gembus
+- E-Mail: 20222@nordakademie.de
 
 Bei Fragen zur Befragung oder zum Umgang mit den erhobenen Daten kannst du dich an die angegebene E-Mail-Adresse wenden.
 
