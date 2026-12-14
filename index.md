@@ -1,13 +1,13 @@
-# Datenschutzinformationen zur Online-Befragung
-
 ## 1. Zweck der Befragung
 Diese Befragung wird eigenverantwortlich im Rahmen einer Bachelorarbeit an der NORDAKADEMIE durchgeführt. Untersucht wird, wie Studierende und Auszubildende generative künstliche Intelligenz bei Programmieraufgaben verwenden und welchen Einfluss sie auf ihre eigenen Programmierfähigkeiten wahrnehmen.
 Die erhobenen Daten werden ausschließlich zur wissenschaftlichen Auswertung im Rahmen dieser Bachelorarbeit verwendet.
 
 ## 2. Verantwortlicher und Kontakt
 Verantwortlich für die Verarbeitung der Umfragedaten ist:
+
 Luca Jan Gembus
 20222@nordakademie.de
+
 Bei Fragen zur Befragung oder zum Umgang mit den erhobenen Daten kannst du dich an die angegebene E-Mail-Adresse wenden.
 
 ## 3. Freiwilligkeit und Teilnahme
@@ -17,12 +17,13 @@ Die Teilnahme setzt voraus, dass du die Datenschutzinformationen zur Kenntnis ge
 
 ## 4. Erhobene und verarbeitete Daten
 Der Fragebogen erfasst folgende Angaben:
-Studiengang beziehungsweise Ausbildungsberuf (freiwillige Angabe)
-Dauer der bisherigen Programmiererfahrung
-Bisherige Erfahrung mit generativer KI beim Programmieren
-Häufigkeit und Formen der KI-Nutzung bei Programmieraufgaben
-Umgang mit KI-generierten Ergebnissen
-Subjektive Einschätzung des Einflusses generativer KI auf die eigenen Programmierfähigkeiten
+- Studiengang beziehungsweise Ausbildungsberuf (freiwillige Angabe)
+- Dauer der bisherigen Programmiererfahrung
+- Bisherige Erfahrung mit generativer KI beim Programmieren
+- Häufigkeit und Formen der KI-Nutzung bei Programmieraufgaben
+- Umgang mit KI-generierten Ergebnissen
+- Subjektive Einschätzung des Einflusses generativer KI auf die eigenen Programmierfähigkeiten
+  
 Namen, Anschriften und E-Mail-Adressen werden im Fragebogen nicht erhoben.
 Die Umfrageantworten werden vertraulich behandelt.
 Bei der technischen Bereitstellung des Online-Fragebogens können seitens des Plattformanbierters außerdem technische Verbindungs- und Nutzungsdaten verarbeitet werden.
@@ -52,12 +53,13 @@ Antworten aus dem durchgeführten Pretest werden nicht in die Hauptauswertung ü
 
 ## 9. Rechte der Teilnehmenden
 Soweit personenbezogene Daten verarbeitet werden und eine Zuordnung zur betreffenden Person möglich ist, bestehen nach Maßgabe der DSGVO insbesondere folgende Rechte:
-Auskunft über die gespeicherten personenbezogenen Daten (Art. 15 DSGVO)
-Berichtigung unrichtiger Daten (Art. 16 DSGVO)
-Löschung personenbezogener Daten unter den gesetzlichen Voraussetzungen (Art. 17 DSGVO)
-Einschränkung der Verarbeitung (Art. 18 DSGVO)
-Datenübertragbarkeit, soweit die gesetzlichen Voraussetzungen vorliegen (Art. 20 DSGVO)
-Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)
+- Auskunft über die gespeicherten personenbezogenen Daten (Art. 15 DSGVO)
+- Berichtigung unrichtiger Daten (Art. 16 DSGVO)
+- Löschung personenbezogener Daten unter den gesetzlichen Voraussetzungen (Art. 17 DSGVO)
+- Einschränkung der Verarbeitung (Art. 18 DSGVO)
+- Datenübertragbarkeit, soweit die gesetzlichen Voraussetzungen vorliegen (Art. 20 DSGVO)
+- Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)
+
 Zur Wahrnehmung dieser Rechte kannst du dich an die unter Abschnitt 2 angegebene Kontaktadresse wenden.
 Darüber hinaus besteht das Recht, eine Beschwerde bei einer zuständigen Datenschutzaufsichtsbehörde einzureichen (Art. 77 DSGVO).
 
