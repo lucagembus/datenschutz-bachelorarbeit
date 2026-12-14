@@ -1,3 +1,5 @@
+# Datenschutzinformationen zur Online-Befragung
+
 ## 1. Zweck der Befragung
 Diese Befragung wird eigenverantwortlich im Rahmen einer Bachelorarbeit an der NORDAKADEMIE durchgeführt. Untersucht wird, wie Studierende und Auszubildende generative künstliche Intelligenz bei Programmieraufgaben verwenden und welchen Einfluss sie auf ihre eigenen Programmierfähigkeiten wahrnehmen.
 Die erhobenen Daten werden ausschließlich zur wissenschaftlichen Auswertung im Rahmen dieser Bachelorarbeit verwendet.
@@ -5,7 +7,7 @@ Die erhobenen Daten werden ausschließlich zur wissenschaftlichen Auswertung im 
 ## 2. Verantwortlicher und Kontakt
 Verantwortlich für die Verarbeitung der Umfragedaten ist:
 
-Luca Jan Gembus
+Luca Jan Gembus<br>
 20222@nordakademie.de
 
 Bei Fragen zur Befragung oder zum Umgang mit den erhobenen Daten kannst du dich an die angegebene E-Mail-Adresse wenden.
